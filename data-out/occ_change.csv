@@ -1,0 +1,98 @@
+occ,education_level,sort,1950,1960,1970,1980,1990,2000,2006,2011,2015,2019,2023
+Accountant,Bachelor's Degree,4,1.377,1.268,1.359,1.211,1.208,1.224,1.308,1.395,1.333,1.38,1.333
+Administrative Assistant,Middle Skills - Other,3,0.925,0.794,0.738,0.712,0.75,0.788,0.774,0.814,0.8,0.8,0.783
+Advertising Agent,,,1.151,1.33,1.386,1.169,1.09,1.212,1.263,1.163,1.333,1.36,1.25
+Aircraft Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.302,1.227,1.29,1.473,1.25,1.3,1.231,1.279,1.289,1.33,1.217
+Airplane Pilot,Bachelor's Degree,4,2.283,1.866,2.076,2.136,1.875,1.97,2.051,2.093,2.222,2.4,2.417
+Architect,,,1.642,1.66,1.8,1.496,1.541,1.515,1.615,1.628,1.756,1.7,1.633
+Assembler,Jobs that Require a High School Diploma or Less,1,,0.918,0.834,0.813,0.787,0.758,0.718,0.698,0.689,0.7,0.667
+Author,,,1.528,1.371,1.517,1.068,1.25,1.212,1.282,1.337,1.333,1.3,1.2
+Auto Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.075,0.959,1,0.926,0.917,0.909,0.897,0.837,0.831,0.8,0.8
+Building Maintenance Technician,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,,,,1.14,1,0.955,0.949,0.93,0.933,0.9,0.9
+Bus Driver,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",1,1.226,1.021,1.069,1.088,0.958,0.82,0.769,0.791,0.778,0.796,0.767
+Bus and Truck Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,,,,1.14,1.042,1.03,0.974,0.977,0.978,1,0.933
+Buyer,,,1.434,1.247,1.248,1.12,1.042,1.03,1.026,1.047,1,0.96,0.833
+CNC Programmer,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,,,1.386,1.29,1.296,0.985,1,0.942,1,0.938,0.867
+Cabinetmaker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.057,1.021,0.972,0.813,0.833,0.758,0.731,0.744,0.667,0.705,0.693
+Cable Technician,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.189,1.247,1.248,1.478,1.458,1.273,1.282,1.163,1.111,1.1,1.067
+Carpenter,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.151,1.041,1.041,0.997,0.917,0.867,0.769,0.791,0.778,0.8,0.817
+Chef,Middle Skills - Other,3,0.774,0.629,0.559,0.556,0.52,0.545,0.513,0.512,0.533,0.54,0.567
+Chemical Engineer,Bachelor's Degree,4,1.83,1.825,1.938,1.93,1.958,2.061,2.179,2.209,2.222,2.08,1.917
+Chemist,Bachelor's Degree,4,1.528,1.495,1.524,1.52,1.5,1.515,1.615,1.512,1.444,1.56,1.417
+Child Care Worker,Jobs that Require a High School Diploma or Less,1,,0.155,0.338,0.428,0.438,0.491,0.486,0.47,0.489,0.48,0.5
+Clinical Lab Technician,Middle Skills - Other,3,0.962,0.835,0.972,0.954,1.042,1.061,1.026,1.023,1.067,0.94,0.933
+College Professor,Graduate Degree,5,1.755,1.577,1.69,1.531,1.583,1.515,1.436,1.395,1.444,1.42,1.333
+Computer Support Specialist,,,,,,,,1.212,1.231,1.209,1.244,1.2,1.083
+Construction Laborer,Jobs that Require a High School Diploma or Less,1,,,0.834,0.854,0.826,0.758,0.69,0.698,0.711,0.72,0.7
+Cook,,,,,,0.743,0.75,0.485,0.467,0.448,0.444,0.44,0.45
+Correctional Officer,Jobs that Require a High School Diploma or Less,1,1.094,1,1,0.997,1,0.97,0.949,0.93,0.94,1,0.967
+Database Administrator,Bachelor's Degree,4,,,,,,1.667,1.744,1.744,1.711,1.84,1.75
+Dental Assistant,Middle Skills - Other,3,,,0.572,0.57,0.608,0.712,0.718,0.698,0.667,0.68,0.667
+Dental Hygienist,Middle Skills - Other,3,,,0.972,0.908,1.125,1.212,1.282,1.163,1.267,1.2,1.167
+Dentist,Graduate Degree,5,1.113,1.948,2.503,2.555,2.604,2.97,3.077,2.791,3.111,3,2.617
+Economist,,,1.755,1.577,1.8,1.745,1.625,1.576,1.692,1.558,1.556,1.46,1.417
+Electrical Engineer,Bachelor's Degree,4,1.679,1.763,1.8,1.74,1.792,1.909,2,2.023,2.067,2,1.833
+Electrical Lineworker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,,,1.29,1.424,1.458,1.364,1.282,1.395,1.489,1.5,1.45
+Electrician,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.34,1.247,1.303,1.353,1.25,1.121,1.026,1.093,1.111,1.04,1
+Emergency Medical Technician,Middle Skills - Other,3,,,,,,0.909,0.974,0.977,0.889,0.94,0.933
+Farmer,,,0.245,0.381,0.6,0.636,0.656,0.776,0.821,0.837,0.889,0.9,0.833
+Firefighter,Middle Skills - Other,3,1.189,1.124,1.248,1.282,1.333,1.405,1.41,1.488,1.467,1.44,1.333
+Food Prep Worker,Jobs that Require a High School Diploma or Less,1,,,,0.499,0.486,0.455,0.428,0.442,0.444,0.48,0.5
+Forklift Operator,Jobs that Require a High School Diploma or Less,1,,,,0.997,0.917,0.788,0.718,0.698,0.689,0.7,0.667
+HVAC Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1,0.835,0.807,0.63,0.573,0.574,0.59,0.581,0.667,0.6,0.667
+Hairdresser,Middle Skills - Other,3,0.774,0.629,0.628,0.63,0.563,0.6,0.513,0.488,0.513,0.56,0.533
+Heavy Equipment Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,,,1.11,1.211,1.125,1,0.949,0.977,1.044,1,0.867
+High School Teacher,Bachelor's Degree,4,,1.206,1.179,1.068,1.208,1.121,1.128,1.163,1.111,1.12,1.05
+Industrial Machinery Repairer,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,,,,1.155,1.133,1.124,1.077,1.07,1.111,1.1,1.033
+Insurance Agent,Middle Skills - Other,3,1.34,1.247,1.152,1.148,1.125,1.042,1.026,1.047,1,1,1
+Janitor,Jobs that Require a High School Diploma or Less,1,0.774,0.711,0.766,0.764,0.708,0.667,0.641,0.628,0.642,0.6,0.617
+Lawyer,Graduate Degree,5,1.906,1.66,2.076,1.923,2.333,2.424,2.59,2.605,2.667,2.5,2.5
+Librarian,,,1.075,1,1.028,0.938,0.917,1.152,1.126,1.163,1.111,1.1,0.983
+Licensed Practical Nurse,Middle Skills - Other,3,0.623,0.526,0.697,0.712,0.833,0.848,0.897,0.907,0.881,0.84,0.833
+Machinist,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.226,1.165,1.152,1.182,1.125,1.061,1.026,0.986,1,1,0.917
+Mail Carrier,Jobs that Require a High School Diploma or Less,1,1.302,1.082,1.11,1.321,1.25,1.206,1.231,1.256,1.244,1.18,1.033
+Market Research Analyst,,,,,,1.638,1.646,1.727,1.795,1.814,1.778,1.72,1.667
+Marketing Manager,,,,1.598,1.593,1.745,1.792,1.727,1.795,1.744,1.778,1.78,1.667
+Mason,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.189,1.144,1.124,1.068,0.958,0.909,0.746,0.774,0.809,0.8,0.833
+Massage Therapist,,,,,,,,0.712,0.641,0.584,0.667,0.68,0.635
+Meat Cutter,Jobs that Require a High School Diploma or Less,1,1.132,1.021,1.083,1.079,0.833,0.758,0.641,0.628,0.667,0.64,0.667
+Mechanical Engineer,Bachelor's Degree,4,1.717,1.763,1.869,1.78,1.729,1.758,1.795,1.791,1.844,1.8,1.667
+Medical Scientist,Graduate Degree,5,,,,1.496,1.448,1.515,1.538,1.558,1.667,1.54,1.492
+Musician,,,1.151,1.124,1.138,1.033,1.045,1.03,1.026,1.047,1.067,1.04,0.983
+Occupational Therapist,Graduate Degree,5,,,,0.997,1.176,1.335,1.308,1.465,1.444,1.34,1.233
+Office Clerk,,,1,0.897,0.766,0.712,0.75,0.733,0.759,0.744,0.756,0.7,0.667
+Operating Engineer,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.151,1.041,1.069,1.173,1.042,0.973,0.949,0.93,1,1,0.967
+Optometrist,Graduate Degree,5,1.189,1.247,2.076,1.834,2.106,2.303,2.179,2.093,2.311,2.3,2.167
+Painter,Jobs that Require a High School Diploma or Less,1,1.151,1,0.972,0.926,0.833,0.758,0.641,0.651,0.667,0.68,0.667
+Personal Care Aide,Jobs that Require a High School Diploma or Less,1,,,,,,0.515,0.487,0.493,0.493,0.544,0.583
+Pharmacist,Graduate Degree,5,1.377,1.371,1.662,1.531,1.717,2.091,2.513,2.651,2.667,2.48,2.167
+Photographer,Middle Skills - Other,3,1.151,1.144,1.166,1,1,1,0.968,0.86,0.956,0.876,0.833
+Physical Therapist,Graduate Degree,5,,,,1.102,1.25,1.308,1.385,1.488,1.556,1.44,1.333
+Physician,Graduate Degree,5,0.962,1.454,1.91,2.92,3.333,3.636,3.718,3.814,4.222,4.4,4
+Plumber,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.226,1.247,1.248,1.296,1.125,1.061,0.974,1.047,1,1,0.917
+Police Officer,Middle Skills - Other,3,1.226,1.082,1.248,1.282,1.333,1.364,1.333,1.442,1.444,1.4,1.333
+Primary School Teacher,Bachelor's Degree,4,1.151,0.979,1.014,0.997,1.084,1.061,1.077,1.116,1.111,1.04,0.983
+Psychologist,Graduate Degree,5,1.566,1.68,1.662,1.277,1.25,1.473,1.538,1.512,1.556,1.6,1.417
+Public Relations Specialist,Bachelor's Degree,4,,,,1.282,1.266,1.273,1.282,1.395,1.333,1.5,1.458
+Quality Technician,Jobs that Require a High School Diploma or Less,1,1.34,1.021,0.972,0.964,0.917,0.909,0.872,0.884,0.889,0.84,0.833
+Radiologic Technologist,Middle Skills - Other,3,,,0.917,0.926,1.083,1.121,1.282,1.279,1.244,1.28,1.283
+Real Estate Agent,Middle Skills - Other,3,1.038,1.186,1.386,1.175,1.208,1.273,1.282,1.116,1.2,1.2,1.25
+Registered Nurse,Bachelor's Degree,4,0.962,0.794,1,1.068,1.25,1.318,1.436,1.512,1.511,1.5,1.417
+Respiratory Therapist,Middle Skills - Other,3,,,,0.919,1.125,1.2,1.282,1.279,1.244,1.2,1.3
+Retail Sales Clerk,Jobs that Require a High School Diploma or Less,1,,,0.697,0.669,0.667,0.848,0.769,0.791,0.778,0.76,0.75
+Roofer,Jobs that Require a High School Diploma or Less,1,1.151,0.938,0.972,0.816,0.75,0.727,0.641,0.674,0.667,0.7,0.75
+School Principal,Graduate Degree,5,1.038,2.165,1.69,1.567,1.458,1.515,1.538,1.512,1.556,1.5,1.333
+Security Guard,Jobs that Require a High School Diploma or Less,1,,,0.945,0.855,0.792,0.727,0.718,0.698,0.667,0.64,0.667
+Server,Jobs that Require a High School Diploma or Less,1,0.585,0.423,0.434,0.448,0.5,0.485,0.513,0.465,0.487,0.5,0.517
+Sheet Metal Worker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.264,1.144,1.179,1.211,1.042,1,0.923,0.93,0.889,0.92,0.833
+Social Worker,,,1,1.021,1.11,0.928,0.958,0.909,0.897,0.93,0.918,0.94,0.917
+Software Developer,Bachelor's Degree,4,,,1.386,1.289,1.417,1.818,1.923,1.977,2.044,2.08,2.083
+Sound Engineering Technician,Middle Skills - Other,3,1.491,1.33,1,0.811,0.679,1.061,1.128,1.163,1.133,1,1
+Special Education Teacher,Bachelor's Degree,4,,,,0.926,0.979,1.006,1.026,1.047,1.067,1.08,1
+Speech Therapist,Graduate Degree,5,,,,1.04,1.19,1.273,1.333,1.395,1.333,1.3,1.2
+Taxi Driver,Jobs that Require a High School Diploma or Less,1,0.887,0.773,0.807,0.712,0.758,0.692,0.641,0.628,0.622,0.6,0.625
+Tool and Die Maker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.453,1.351,1.359,1.367,1.292,1.185,1.154,1.163,1.156,1.1,1.05
+Truck Driver,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.038,0.979,1.041,1.14,0.991,0.97,0.923,0.907,0.924,0.92,0.867
+Veterinarian,Graduate Degree,5,2.057,1.495,1.8,1.684,1.708,1.727,1.923,2.093,2,1.92,2.083
+Warehouse Worker,Jobs that Require a High School Diploma or Less,1,,0.979,0.862,0.89,0.758,0.758,0.692,0.698,0.667,0.64,0.642
+Welder,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2,1.264,1.124,1.083,1.122,0.979,0.909,0.821,0.847,0.889,0.86,0.833

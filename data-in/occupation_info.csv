@@ -1,0 +1,91 @@
+occ,education_level,sort
+Accountant,Bachelor's Degree,4
+Airplane Pilot,Bachelor's Degree,4
+Chemist,Bachelor's Degree,4
+Chemical Engineer,Bachelor's Degree,4
+Electrical Engineer,Bachelor's Degree,4
+Management Analyst,Bachelor's Degree,4
+Mechanical Engineer,Bachelor's Degree,4
+Public Relations Specialist,Bachelor's Degree,4
+Computer Network Administrator,Bachelor's Degree,4
+Database Administrator,Bachelor's Degree,4
+Web Developer,Bachelor's Degree,4
+Operations Research Analyst,Bachelor's Degree,4
+Primary School Teacher,Bachelor's Degree,4
+High School Teacher,Bachelor's Degree,4
+Special Education Teacher,Bachelor's Degree,4
+Software Developer,Bachelor's Degree,4
+Human Resources Specialist,Bachelor's Degree,4
+Registered Nurse,Bachelor's Degree,4
+Occupational Therapist,Graduate Degree,5
+Optometrist,Graduate Degree,5
+Speech Therapist,Graduate Degree,5
+Physical Therapist,Graduate Degree,5
+Psychologist,Graduate Degree,5
+Medical Scientist,Graduate Degree,5
+Veterinarian,Graduate Degree,5
+Pharmacist,Graduate Degree,5
+Dentist,Graduate Degree,5
+Physician,Graduate Degree,5
+School Principal,Graduate Degree,5
+College Professor,Graduate Degree,5
+Lawyer,Graduate Degree,5
+Assembler,Jobs that Require a High School Diploma or Less,1
+Roofer,Jobs that Require a High School Diploma or Less,1
+Painter,Jobs that Require a High School Diploma or Less,1
+Packer,Jobs that Require a High School Diploma or Less,1
+Construction Laborer,Jobs that Require a High School Diploma or Less,1
+Forklift Operator,Jobs that Require a High School Diploma or Less,1
+Warehouse Worker,Jobs that Require a High School Diploma or Less,1
+Quality Technician,Jobs that Require a High School Diploma or Less,1
+Meat Cutter,Jobs that Require a High School Diploma or Less,1
+Security Guard,Jobs that Require a High School Diploma or Less,1
+Retail Sales Clerk,Jobs that Require a High School Diploma or Less,1
+Personal Care Aide,Jobs that Require a High School Diploma or Less,1
+Janitor,Jobs that Require a High School Diploma or Less,1
+Correctional Officer,Jobs that Require a High School Diploma or Less,1
+Server,Jobs that Require a High School Diploma or Less,1
+Food Prep Worker,Jobs that Require a High School Diploma or Less,1
+Child Care Worker,Jobs that Require a High School Diploma or Less,1
+Mail Carrier,Jobs that Require a High School Diploma or Less,1
+Taxi Driver,Jobs that Require a High School Diploma or Less,1
+Cable Technician,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Bus Driver,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",1
+Truck Driver,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Operating Engineer,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Carpenter,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Electrician,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Mason,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Sheet Metal Worker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+HVAC Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Plumber,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Building Maintenance Technician,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Electrical Lineworker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+CNC Programmer,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Auto Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Aircraft Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Bus and Truck Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Tool and Die Maker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Cabinetmaker,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Heavy Equipment Mechanic,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Industrial Machinery Repairer,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Machinist,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Welder,"Middle Skills - Construction, Manufacturing, Transportation, Installation and Repair",2
+Insurance Agent,Middle Skills - Other,3
+Real Estate Agent,Middle Skills - Other,3
+Clinical Lab Technician,Middle Skills - Other,3
+Licensed Practical Nurse,Middle Skills - Other,3
+Medical Assistant,Middle Skills - Other,3
+Dental Assistant,Middle Skills - Other,3
+Dental Hygienist,Middle Skills - Other,3
+Radiologic Technologist,Middle Skills - Other,3
+Respiratory Therapist,Middle Skills - Other,3
+Emergency Medical Technician,Middle Skills - Other,3
+Firefighter,Middle Skills - Other,3
+Police Officer,Middle Skills - Other,3
+Insurance Appraiser,Middle Skills - Other,3
+Administrative Assistant,Middle Skills - Other,3
+Photographer,Middle Skills - Other,3
+Sound Engineering Technician,Middle Skills - Other,3
+Chef,Middle Skills - Other,3
+Hairdresser,Middle Skills - Other,3
